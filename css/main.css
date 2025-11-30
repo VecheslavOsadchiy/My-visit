@@ -52,7 +52,7 @@ header nav ul {
     justify-content: space-between;
     position: relative;
     z-index: 2;
-    
+
 }
 
 header nav ul li {
@@ -149,4 +149,36 @@ header nav ul li.btn a:hover {
     object-fit: cover;
     transform: translateY(-150px);
     z-index: 1;
+}
+
+.why {
+    padding-top: 70px;
+}
+
+.why h2 {
+    font-weight: 600;
+    font-size: 31px;
+
+}
+
+.arguments {
+    display: flex;
+    flex-direction: column;
+    max-width: 100%;
+    margin: 0 auto;
+}
+
+.arguments span {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+    padding: 15px;
+}
+
+.arguments img {
+    position: relative;
+    top: 20px;
+    width: 40px;
+    height: 40px;
+    padding: 6px;
 }
